@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-I am a first-year PhD candidate in the HKUST NLP Group, supervised by Professor Junxian He. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
+I am a first-year PhD candidate at HKUST NLP Group. Professor Junxian He is my PhD supervisor. I graduated from Shanghai Jiao Tong University (SJTU) in June 2024. My research focuses on natural language processing and machine learning.
 
 ## Research Interests and Skills
 
@@ -19,14 +19,14 @@ I am a first-year PhD candidate in the HKUST NLP Group, supervised by Professor 
 
 ## Academic Background
 
-- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024–Present). HKUST NLP Group; supervisor: Professor Junxian He.
-- **B.Eng.**, Shanghai Jiao Tong University (2020–2024); graduated in June 2024.
+- **Ph.D. in Computer Science (2024-Present)**, Hong Kong University of Science and Technology; HKUST NLP Group; PhD supervisor: Professor Junxian He.
+- **B.Eng. (2020-2024)**, Shanghai Jiao Tong University; graduated in June 2024.
 
 ## Research Experience
 
-- **Research Intern**, MINIMAX (February 2025–Present)
-- **Research Intern**, Tencent WXG (June 2024–September 2024); advisor: Zifei Shan
-- **Research Intern**, Shanghai AI Lab (June 2023–December 2023); advisor: Prof. Yu Cheng
+- **Research Intern**, MINIMAX (February 2025 - Present)
+- **Research Intern**, Tencent WXG (June 2024 - September 2024); advisor: Zifei Shan
+- **Research Intern**, Shanghai AI Lab (June 2023 - December 2023); advisor: Prof. Yu Cheng
 
 ## Publications
 
