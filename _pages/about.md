@@ -11,8 +11,8 @@ I am **Junteng Liu**, a first-year PhD candidate at the HKUST NLP Group, Hong Ko
 
 ## Academic Background
 
-- **Ph.D. in Computer Science**, Hong Kong University of Science and Technology (2024 - Present)
-- **B.Eng.**, Shanghai Jiao Tong University (2020 - 2024); graduated in June 2024
+- **Ph.D. in Computer Science** (2024-Present), Hong Kong University of Science and Technology
+- **B.Eng.** (2020-2024), Shanghai Jiao Tong University; graduated in June 2024
 
 I am a member of the HKUST NLP Group, which is led by Professor Junxian He. Professor Junxian He is my PhD supervisor and previously advised me during my undergraduate studies at SJTU.
 
